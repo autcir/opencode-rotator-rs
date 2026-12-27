@@ -1,6 +1,5 @@
 # opencode-ip-rotator-rs
 
-[![CI](https://github.com/autcir/opencode-rotator-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/autcir/opencode-rotator-rs/actions/workflows/ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/autcir/opencode-rotator-rs)](https://github.com/autcir/opencode-rotator-rs/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Rust edition 2024](https://img.shields.io/badge/rust-edition%202024-orange)](https://doc.rust-lang.org/edition-guide/rust-2024/index.html)
