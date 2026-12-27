@@ -1,7 +1,7 @@
 # opencode-ip-rotator-rs
 
-[![CI](https://github.com/autcir/opencode-ip-rotator-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/autcir/opencode-ip-rotator-rs/actions/workflows/ci.yml)
-[![Latest release](https://img.shields.io/github/v/release/autcir/opencode-ip-rotator-rs)](https://github.com/autcir/opencode-ip-rotator-rs/releases/latest)
+[![CI](https://github.com/autcir/opencode-rotator-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/autcir/opencode-rotator-rs/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/autcir/opencode-rotator-rs)](https://github.com/autcir/opencode-rotator-rs/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Rust edition 2024](https://img.shields.io/badge/rust-edition%202024-orange)](https://doc.rust-lang.org/edition-guide/rust-2024/index.html)
 
@@ -37,8 +37,8 @@ the scenes.
 ### Linux / macOS
 
 ```bash
-git clone https://github.com/autcir/opencode-ip-rotator-rs.git
-cd opencode-ip-rotator-rs
+git clone https://github.com/autcir/opencode-rotator-rs.git
+cd opencode-rotator-rs
 cargo build --release
 export WARP_CLI="$PWD/warp-docker-cli"
 PORT=8000 ROTATOR_PORT=8001 ./target/release/opencode-ip-rotator
@@ -170,7 +170,7 @@ This repository ships an Omarchy Shell bar widget at its root: it shows the veri
 Install the plugin:
 
 ```sh
-omarchy plugin add https://github.com/autcir/opencode-ip-rotator-rs --enable
+omarchy plugin add https://github.com/autcir/opencode-rotator-rs --enable
 ```
 
 Remove it:
