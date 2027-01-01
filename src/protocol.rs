@@ -73,7 +73,7 @@ pub fn generate_session_id() -> String {
     let time_hex = format!("{value:012x}");
 
     let mut seed_bytes = [0u8; 16];
-    rand::RngCore::fill_bytes(&mut rand::rng(), &mut seed_bytes);
+    rand::Rng::fill_bytes(&mut rand::rng(), &mut seed_bytes);
     let seed: String = seed_bytes.iter().map(|b| format!("{b:02x}")).collect();
     let mut hasher = Sha256::new();
     hasher.update(format!("{seed}:opencode_free_session").as_bytes());
@@ -89,7 +89,7 @@ pub fn generate_session_id() -> String {
 /// OpenCode message ids look like `msg_<12 hex>0x<12 base62>`.
 pub fn generate_request_id() -> String {
     let mut bytes = [0u8; 18];
-    rand::RngCore::fill_bytes(&mut rand::rng(), &mut bytes);
+    rand::Rng::fill_bytes(&mut rand::rng(), &mut bytes);
     let hex_part: String = bytes[..6].iter().map(|b| format!("{b:02x}")).collect();
     const CHARS: &[u8] = b"0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz";
     let rand_part: String = bytes[6..]

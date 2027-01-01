@@ -473,7 +473,7 @@ pub async fn forward(
 
     let lease_id: String = {
         let mut bytes = [0u8; 16];
-        rand::RngCore::fill_bytes(&mut rand::rng(), &mut bytes);
+        rand::Rng::fill_bytes(&mut rand::rng(), &mut bytes);
         bytes.iter().map(|b| format!("{b:02x}")).collect()
     };
     if !state
